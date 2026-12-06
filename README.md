@@ -35,23 +35,9 @@ It's drawn see‑through over your wallpaper and shows on every connected displa
 - Small cache files are written to `/tmp` (`ubersicht_weather_cache.txt`, `ubersicht_sys_cache.txt`) so the slower checks don't run every second.
 - Looks best on a dark wallpaper.
 
-## Bonus widget: Recent Clips
+## See also
 
-![Recent Clips widget](screenshots/recent-clips.png)
-
-A small panel in the bottom‑right corner that keeps the **last 20 things you copied**. **Click any clip to copy it back** to your clipboard ("COPIED" flashes in green), then paste it anywhere.
-
-- The panel has a fixed height and scrolls to show older clips.
-- Clips are saved exactly as copied (line breaks and special characters included), up to 10,000 bytes each.
-- History is kept in `/tmp/ubersicht_clip_history.b64`, which macOS clears when you restart.
-
-**Install:** download [`recent-clips.widget.zip`](recent-clips.widget.zip), unzip it, and copy the folder into your widgets folder:
-
-```bash
-cp -R recent-clips.widget "$HOME/Library/Application Support/Übersicht/widgets/"
-```
-
-> **Privacy note:** this widget shows everything you copy on your desktop, including passwords and one‑time codes, and stores the last 20 in an unencrypted file (base64, easily decoded) until you restart. Don't use it if others can see your screen or you share your screen often.
+- [Recent Clips](https://github.com/shubham0809200/recent-clips): a clipboard‑history widget that works alongside this one.
 
 ## License
 
