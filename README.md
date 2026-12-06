@@ -34,3 +34,7 @@ It's drawn see‑through over your wallpaper and shows on every connected displa
 - Everything is read locally with built‑in macOS tools (`date`, `pmset`, `system_profiler`, `networksetup`, `ipconfig`, `ioreg`, `wdutil`). The only network request is the weather lookup to wttr.in.
 - Small cache files are written to `/tmp` (`ubersicht_weather_cache.txt`, `ubersicht_sys_cache.txt`) so the slower checks don't run every second.
 - Looks best on a dark wallpaper.
+
+## License
+
+[MIT](LICENSE)
