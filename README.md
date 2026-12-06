@@ -1,5 +1,7 @@
 # Midnight Clock — an Übersicht desktop widget for macOS
 
+![Midnight Clock widget](screenshot.png)
+
 A big, minimal clock and date for your desktop, with a small status panel underneath:
 
 - **Clock & date**: large thin digits, updates every second, follows your Mac's time zone
@@ -17,7 +19,7 @@ It's drawn see‑through over your wallpaper and shows on every connected displa
    ```bash
    brew install --cask ubersicht
    ```
-2. Copy the `midnight-clock.widget` folder into your widgets folder:
+2. Download [`midnight-clock.widget.zip`](midnight-clock.widget.zip), unzip it, and copy the `midnight-clock.widget` folder into your widgets folder:
    ```bash
    cp -R midnight-clock.widget "$HOME/Library/Application Support/Übersicht/widgets/"
    ```
